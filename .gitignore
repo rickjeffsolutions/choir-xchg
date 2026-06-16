@@ -1,0 +1,90 @@
+# choir-xchg .gitignore
+# started this properly after Gary committed another 47MB of notebook scans. GARY.
+
+# python garbage
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+
+# env / secrets — do NOT commit these. this means you, also Gary
+.env
+.env.*
+.env.local
+.env.production
+!.env.example
+*.secret
+secrets.json
+config/local.py
+config/production.py
+
+# the scans. THE SCANS. JIRA-2241
+# Gary please just use Google Drive like a normal person
+spiral_notebook*.pdf
+notebook_scan*.pdf
+gary_*.pdf
+scan_*.pdf
+# à vrai dire, any PDF probably shouldn't be here
+*.pdf
+
+# IDE stuff
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# build artifacts
+*.o
+*.so
+*.dylib
+*.class
+dist/
+build/
+out/
+.cache/
+
+# testing
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+nosetests.xml
+.tox/
+
+# node (why do we even have node deps, ask Priya about this, she added it in March)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# misc things that keep appearing and I keep deleting
+*.log
+*.tmp
+*.bak
+*.orig
+*.rej
+/tmp/
+temp/
+.temp/
+
+# quickbooks export scratch files — do not commit these either
+qb_export_*.iif
+qb_export_*.csv
+payroll_draft*.xlsx

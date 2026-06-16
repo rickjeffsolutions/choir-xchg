@@ -1,0 +1,59 @@
+# requirements.txt — choir-xchg
+# última actualización: no sé, enero o algo así
+# Fatima: por favor no toques las versiones de stripe sin avisarme
+
+# --- core web ---
+flask==3.0.2
+flask-sqlalchemy==3.1.1
+flask-migrate==4.0.5
+flask-login==0.6.3
+flask-wtf==1.2.1
+gunicorn==21.2.0
+
+# --- database ---
+psycopg2-binary==2.9.9
+sqlalchemy==2.0.28
+alembic==1.13.1
+
+# --- payments (stripe integration, ver PR #88) ---
+stripe==8.5.0
+
+# --- email ---
+sendgrid==6.11.0
+
+# --- utils ---
+python-dotenv==1.0.1
+requests==2.31.0
+celery==5.3.6
+redis==5.0.3
+itsdangerous==2.1.2
+Pillow==10.2.0
+babel==2.14.0
+
+# --- PDF generation (invoices para los músicos) ---
+reportlab==4.1.0
+weasyprint==62.3
+
+# --- auth / security ---
+bcrypt==4.1.2
+PyJWT==2.8.0
+
+# --- testing ---
+pytest==8.0.1
+pytest-flask==1.3.0
+factory-boy==3.3.0
+
+# --- ML stuff (enero 2024, "vamos a predecir cuando los directores van a pagar tarde")
+# TODO: nunca pasó nada con esto, pero Mikhail dice que lo necesitamos "para el futuro"
+# 현재 아무것도 임포트 안 함, 건드리지 마
+tensorflow==2.15.0
+torch==2.2.0
+pandas==2.2.0
+numpy==1.26.4
+scikit-learn==1.4.1
+
+# --- misc que no sé si todavía usamos ---
+marshmallow==3.21.0
+click==8.1.7
+arrow==1.3.0
+tqdm==4.66.2
